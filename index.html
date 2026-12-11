@@ -1,69 +1,199 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Ali Hasany | Academic Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
-        <h1>Your Name</h1>
-        <p>Computer Science Student</p>
+        <h1>Syed Ali Hasany</h1>
+        <p>PhD Student in Computer Science</p>
+        <p>University of Iowa</p>
     </header>
 
     <nav>
         <a href="#about">About Me</a>
+        <a href="#research">Research Interests</a>
         <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
     </nav>
 
     <section id="about">
         <h2>About Me</h2>
+
         <p>
-            I am a computer science student interested
-            in programming, technology, and artificial
-            intelligence.
+            I am a PhD student in the Department of
+            Computer Science at the University of Iowa.
+            My primary research interest is Machine Ethics.
         </p>
+
+        <p>
+            I have an academic background in electrical
+            engineering and computer science, with project
+            experience in embedded systems, control systems,
+            software development, and power electronics.
+        </p>
+
+        <p>
+            My research interests include the use of formal
+            logic and causal reasoning to study ethical
+            decision-making in artificial intelligence systems.
+        </p>
+    </section>
+
+    <section id="research">
+        <h2>Research Interests</h2>
+
+        <ul>
+            <li>Machine Ethics</li>
+            <li>Artificial Intelligence</li>
+            <li>Actual Causality and Causal Reasoning</li>
+            <li>Formal Logic</li>
+            <li>Automated Reasoning</li>
+        </ul>
     </section>
 
     <section id="education">
         <h2>Education</h2>
-        <p>University Name</p>
-        <p>Major: Computer Science</p>
-    </section>
 
-    <section id="skills">
-        <h2>Technical Skills</h2>
-        <ul>
-            <li>Python</li>
-            <li>HTML and CSS</li>
-            <li>Scratch</li>
-            <li>Problem Solving</li>
-        </ul>
+        <h3>University of Iowa</h3>
+        <p>PhD in Computer Science (In Progress)</p>
+        <p>Iowa City, Iowa, United States</p>
+
+        <h3>National University of Sciences and Technology (NUST)</h3>
+        <p>Bachelor's in Electrical Engineering</p>
+        <p>2018 - 2022</p>
+        <p>Islamabad, Pakistan</p>
     </section>
 
     <section id="projects">
-        <h2>My Projects</h2>
+        <h2>Selected Projects</h2>
 
-        <h3>Project 1: Scratch Game</h3>
-        <p>A game I created using Scratch.</p>
+        <div class="project">
+            <h3>SmartValve™</h3>
 
-        <h3>Project 2: Python Programming</h3>
-        <p>Programs using conditionals, loops and functions.</p>
+            <p class="date">July 2022 - June 2023</p>
+
+            <p>
+                A power flow control technology based on
+                modular static synchronous series compensation.
+                The technology regulates power flow through
+                controlled voltage injection in transmission lines.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Nonlinear Control Algorithm for an Electric Vehicle</h3>
+
+            <p class="date">September 2021 - May 2022</p>
+
+            <p>
+                Designed a nonlinear controller to regulate
+                the DC bus voltage of an electric vehicle
+                powered by solar panels, batteries, and
+                ultracapacitors.
+            </p>
+
+            <p>
+                The controller was modeled in MATLAB/Simulink
+                and evaluated through hardware-in-the-loop testing.
+                PCB designs were developed using KiCad.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Electronic Voting Machine Using Microsoft ElectionGuard</h3>
+
+            <p class="date">May 2021 - August 2021</p>
+
+            <p>
+                Implemented an end-to-end verifiable electronic
+                voting system using Microsoft ElectionGuard.
+                The project explored cryptographic methods for
+                protecting ballots and verifying election results,
+                including zero-knowledge proofs.
+            </p>
+
+            <a href="https://github.com/microsoft/electionguard"
+               target="_blank" rel="noopener noreferrer">
+                Learn more about ElectionGuard
+            </a>
+        </div>
+
+        <div class="project">
+            <h3>Quasi Z-Source Inverter</h3>
+
+            <p class="date">December 2021 - January 2022</p>
+
+            <p>
+                Simulated a three-phase power inverter in
+                MATLAB/Simulink, constructed a physical circuit,
+                and validated its output using an oscilloscope.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Gas Detector Using Arduino and LabVIEW</h3>
+
+            <p class="date">May 2021 - June 2021</p>
+
+            <p>
+                Developed a gas detection prototype using
+                an Arduino microcontroller, gas sensors,
+                and LabVIEW graphical programming.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Digital Signal Processing and Filter Design</h3>
+
+            <p class="date">December 2020</p>
+
+            <p>
+                Used MATLAB to implement Butterworth filtering
+                for audio noise reduction and signal reconstruction.
+            </p>
+        </div>
     </section>
 
     <section id="contact">
         <h2>Contact</h2>
-        <a href="https://github.com/username">My GitHub</a>
+
+        <p>
+            Department of Computer Science<br>
+            University of Iowa<br>
+            Iowa City, Iowa, United States
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:syedali-hasany@uiowa.edu">
+                syedali-hasany@uiowa.edu
+            </a>
+        </p>
+
+        <p>
+            <a href="https://www.linkedin.com/in/syed-ali-hasany-045025145/"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn Profile
+            </a>
+        </p>
+
+        <p>
+            <a href="https://cs.uiowa.edu/"
+               target="_blank" rel="noopener noreferrer">
+                Department of Computer Science
+            </a>
+        </p>
     </section>
 
     <footer>
-        <p>My Computer Science Portfolio</p>
+        <p>Syed Ali Hasany | University of Iowa</p>
     </footer>
 
 </body>
