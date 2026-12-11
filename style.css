@@ -10,7 +10,11 @@ header {
     background-color: #1e3a5f;
     color: white;
     text-align: center;
-    padding: 30px;
+    padding: 40px;
+}
+
+header p {
+    margin: 5px;
 }
 
 h1 {
@@ -27,6 +31,7 @@ nav a {
     color: white;
     text-decoration: none;
     margin: 10px;
+    display: inline-block;
 }
 
 nav a:hover {
@@ -35,20 +40,59 @@ nav a:hover {
 
 section {
     background-color: white;
-    max-width: 800px;
+    max-width: 900px;
     margin: 20px auto;
-    padding: 20px;
+    padding: 25px;
     border: 1px solid lightgray;
     border-radius: 8px;
 }
 
 h2 {
     color: #1e3a5f;
+    border-bottom: 2px solid #1e3a5f;
+    padding-bottom: 10px;
+}
+
+h3 {
+    color: #294e78;
 }
 
 p {
     font-size: 16px;
     line-height: 1.6;
+}
+
+li {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.project {
+    background-color: #f8f9fa;
+    border-left: 4px solid #294e78;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.project h3 {
+    margin-top: 0;
+}
+
+.date {
+    color: #666666;
+    font-size: 14px;
+    font-style: italic;
+}
+
+section a {
+    color: #0077b5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+section a:hover {
+    text-decoration: underline;
 }
 
 footer {
